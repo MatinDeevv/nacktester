@@ -1,15 +1,15 @@
 <p align="center">
   <a href="https://github.com/MatinDeevv/nacktester">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=NackTester%20—%20Execution-Realistic%20Backtest&fontSize=55&fontColor=fff&animation=twinkling" width="100%"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=NackTester%20—%20Execution-Realistic%20Backtest&fontSize=60&fontColor=fff&animation=twinkling" width="100%"/>
   </a>
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![11798 KB](https://img.shields.io/badge/11798-KB-4A90E2?style=for-the-badge) ![MatinDeevv Portfolio](https://img.shields.io/badge/MatinDeevv-Portfolio-6366f1?style=for-the-badge)
+  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-11798KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
 </p>
 
 <p align="center">
-  <i>Execution-realistic backtest engine with GUI.</i>
+  <i>Execution-realistic backtest engine with GUI</i>
 </p>
 
 <p align="center">
@@ -18,39 +18,47 @@
 
 <p align="center">
 ![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
 </p>
-
 
 ---
 
-## Table of Contents
+## 📖 Table of Contents
 
 - [Overview](#overview)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Project Structure](#project-structure)
-- [Project Health](#project-health)
-- [Roadmap](#roadmap)
-- [License](#license)
-
+- [✨ Features](#-features)
+- [🛠️ Tech Stack](#-tech-stack)
+- [🚀 Installation](#-installation)
+- [⚡ Quick Start](#-quick-start)
+- [📁 Project Structure](#-project-structure)
+- [📊 Project Health](#-project-health)
+- [🗺️ Roadmap](#-roadmap)
+- [🤝 Contributing](#-contributing)
+- [📜 License](#-license)
 
 ---
 
 ## 📖 Overview
 
-Execution-realistic backtest engine with GUI.
+A substantial execution-realistic backtest engine with GUI. Features execution, indicators, metrics, and monte carlo modules.
 
-This repository is part of the MatinDeevv GitHub portfolio. It has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
+> This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
 ---
 
 ## ✨ Features
 
-- Execution-realistic backtest engine
-- GUI
-- execution / indicators / metrics / monte_carlo modules
+### ✅ Execution-realistic
+Realistic fill modeling
+
+### ✅ GUI
+Graphical interface
+
+### ✅ Monte Carlo
+Statistical validation
+
+### ✅ Indicators/metrics
+Technical analysis tools
 
 ---
 
@@ -66,7 +74,7 @@ This repository is part of the MatinDeevv GitHub portfolio. It has been professi
 
 ### Prerequisites
 
-Ensure you have the appropriate runtime installed for your platform.
+Ensure you have the appropriate runtime and build tools installed for your platform.
 
 ### From Source
 
@@ -154,10 +162,10 @@ All Rights Reserved. Internal use only.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=140&section=footer" width="100%"/>
 </p>
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
 </p>
