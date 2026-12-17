@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-11798KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/11798%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![backtest](https://img.shields.io/badge/backtest-2E86AB?style=flat-square) ![execution-realistic](https://img.shields.io/badge/execution-realistic-2E86AB?style=flat-square) ![gui](https://img.shields.io/badge/gui-2E86AB?style=flat-square) ![monte-carlo](https://img.shields.io/badge/monte-carlo-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/backtest-2E86AB?style=flat-square" alt="backtest"> <img src="https://img.shields.io/badge/execution-realistic-2E86AB?style=flat-square" alt="execution-realistic"> <img src="https://img.shields.io/badge/gui-2E86AB?style=flat-square" alt="gui"> <img src="https://img.shields.io/badge/monte-carlo-2E86AB?style=flat-square" alt="monte-carlo"> <img src="https://img.shields.io/badge/python-2E86AB?style=flat-square" alt="python">
 </p>
 
 <p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
 </p>
 
 ---
@@ -40,7 +40,7 @@
 
 ## 📖 Overview
 
-A substantial execution-realistic backtest engine with GUI. Features execution, indicators, metrics, and monte carlo modules.
+A substantial execution-realistic backtest engine with GUI.
 
 > This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
@@ -48,25 +48,29 @@ A substantial execution-realistic backtest engine with GUI. Features execution, 
 
 ## ✨ Features
 
-### ✅ Execution-realistic
-Realistic fill modeling
 
-### ✅ GUI
-Graphical interface
+<div class="feature-card">
+  <strong>✅ Execution-realistic</strong><br>
+  Realistic fill modeling
+</div>
 
-### ✅ Monte Carlo
-Statistical validation
+<div class="feature-card">
+  <strong>✅ GUI</strong><br>
+  Graphical interface
+</div>
 
-### ✅ Indicators/metrics
-Technical analysis tools
+<div class="feature-card">
+  <strong>✅ Monte Carlo</strong><br>
+  Statistical validation
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
 
 ---
 
@@ -167,5 +171,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
